@@ -2,6 +2,10 @@
 
 # Controle documental — Atividade2-EdN
 
+## Runtime das ações do CI · 20/12/2026
+
+Checkout 7.0.1 e setup-python 6.3.0 usam Node.js 24. O workflow roda a suíte dos exercícios e a verificação documental com Python 3.12.
+
 Versão **1.0.0**, 11/11/2026. Código analisado: `ecde9d5c162a66cb80e4581856d7d353c2bb4a34`. Histórico: criação dos documentos de projeto, dois UML e casos de teste rastreados por script.
 
 | ID | Artefato | Versão |
